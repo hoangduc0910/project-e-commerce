@@ -1,0 +1,32 @@
+$kind: collection
+variables:
+  - key: json_web_token_0moo
+    secret: true
+    disabled: false
+  - key: json_web_token_0kkw
+    secret: true
+    disabled: false
+  - key: json_web_token_08dg
+    secret: true
+    disabled: false
+  - key: json_web_token_13dn
+    secret: true
+    disabled: false
+  - key: json_web_token_16zk
+    secret: true
+    disabled: false
+  - key: json_web_token_0ebk
+    secret: true
+    disabled: false
+  - key: json_web_token_0xrp
+    secret: true
+    disabled: false
+  - key: json_web_token_02gk
+    secret: true
+    disabled: false
+  - key: json_web_token_0vvf
+    secret: true
+    disabled: false
+  - key: json_web_token_13sb
+    secret: true
+    disabled: false

@@ -1,0 +1,21 @@
+$kind: http-request
+url: http://localhost:8080/api/v1/auth/register
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"username\": \"test03\",\r
+
+    \  \"email\": \"test03@example.com\",\r
+
+    \  \"password\": \"Test@12345\",\r
+
+    \  \"fullName\": \"Người dùng thử \",\r
+
+    \  \"address\" : \"HN\",\r
+
+    \  \"phone\": \"0912122679\"\r
+
+    }"
+order: 1000

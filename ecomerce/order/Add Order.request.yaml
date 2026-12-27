@@ -1,0 +1,17 @@
+$kind: http-request
+url: http://localhost:8080/api/v1/orders
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"address\": \"Cầu Giấy, Hà Nội\",\r
+
+    \    \"phone\": \"0912345678\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_13dn}}"
+order: 1000

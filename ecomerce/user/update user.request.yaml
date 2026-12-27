@@ -1,0 +1,23 @@
+$kind: http-request
+url: //localhost:8080/api/v1/users/6
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \  \"username\": \"user5993\",\r
+
+    \  \"email\": \"user51@gmail.com\",\r
+
+    \  \"password\": \"Abc@1234\",\r
+
+    \  \"fullName\": \"Nguyen Van Z212\",\r
+
+    \  \"phone\": \"0398564777\",\r
+
+    \  \"address\": \"Ha Noi\",\r
+
+    \  \"roleId\": 1\r
+
+    }"
+order: 4000

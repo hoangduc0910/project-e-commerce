@@ -1,0 +1,11 @@
+$kind: http-request
+url: http://localhost:8080/api/v1/orders/6/status
+method: PUT
+body:
+  type: json
+  content: '{"status": "CONFIRMED"}'
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_02gk}}"
+order: 5000

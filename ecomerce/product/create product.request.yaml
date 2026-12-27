@@ -1,0 +1,21 @@
+$kind: http-request
+url: localhost:8080/api/v1/products
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\": \"Dell Monitor\",\r
+
+    \    \"description\": \"1111\",\r
+
+    \    \"price\": 350000.00,\r
+
+    \    \"quantity\": 100,\r
+
+    \    \"imageUrl\": \"111.jpg\",\r
+
+    \    \"category\": { \"id\": 2 }\r
+
+    }"
+order: 4000
